@@ -1,0 +1,6 @@
+1. Create a public GitHub repository named ai-model-decision-audit.
+2. Upload this scaffold plus the extracted source files from AI_Model_Decision_Audit_Desktop_Beta_1.zip.
+3. Enable Issues.
+4. Create a pre-release tag v1.1.0-beta.1.
+5. Paste RELEASE_NOTES_BETA_1.md into release notes.
+6. Attach AI_Model_Decision_Audit_Desktop_Beta_1.zip as the release asset.
